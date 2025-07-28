@@ -1,0 +1,39 @@
+#include<stdio.h>
+#include<stdbool.h>
+int main(){
+	int category=0;
+	float price=0;
+	printf("输入商品类型 （1 代表电子商品 2代表服装）\n");
+	scanf("%d",&category);
+	printf("输入商品价格\n");
+	scanf("%f",&price);
+	
+	switch(category){
+		case 1:if (price<500){
+			       printf("电子商品价格较低，无优惠");
+				 }
+			    else if (price>1000){
+			   	    printf("电子商品可享10%优惠");
+				}
+			   	else {
+				   printf("电子商品可享5%的优惠");
+				}
+			break;
+		case 2:
+		       if (price<200) {
+			       printf("服装价格较低，无优惠");
+		         }
+		       else if (price>500)  { 
+			       printf("服装享受15%的优惠");
+			   }
+			   else {
+			   printf("服装享受8%的优惠");}
+			break;
+		default:
+			printf("你输入的商品类型错误");
+		}
+	return 0;	
+	}
+
+    
+	
