@@ -1,0 +1,30 @@
+#include<stdio.h>
+
+int main(){
+     int He=0;
+     int jiansuozhi1=1;
+     int ouhe1=0;
+     
+     while(jiansuozhi1<=100){
+     if (jiansuozhi1%2==0){
+     	ouhe1=ouhe1=jiansuozhi1+ouhe1;
+	 }
+	 jiansuozhi1=jiansuozhi1+1;
+	   }
+	 printf("1到100中所有偶数和是%d",ouhe1);
+     return 0;}
+    #include<stdio.h>
+//两种while式语句的运用；
+int main(){
+     int He=0;
+     int jiansuozhi1=1;
+     int ouhe1=0;
+     
+     do {if (jiansuozhi1%2==0){
+     	ouhe1=jiansuozhi1+ouhe1;
+	 }
+	 jiansuozhi1=jiansuozhi1+1;
+	 }while (jiansuozhi1<=100);
+	 printf("1到100的偶数和为%d",ouhe1);
+     return 0;}
+    
