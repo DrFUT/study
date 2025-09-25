@@ -1,0 +1,27 @@
+int main() {
+    int arr[]={0,100,1000,10000,100000,1000000,100000000};
+    int t=0;
+    printf("欢迎使用水仙花数检测器，你先查找几位数的水仙花数\n");
+    scanf("%d",&t);
+    for(int i=arr[t-1];i<arr[t];i++) {
+        int crr[t];
+        for(int j=0;j<t;j++) {
+            int num=arr[t-1]+j;
+            for (int k=0;k<t;k++) {
+                crr[j]=num%10;
+                num=num/10;
+            }
+        int sum=0;
+        for (int f=0;f<t;f++) {
+            sum=crr[f]*crr[f]*crr[f]+sum;
+
+        }
+        if (sum==arr[t-1]+j) {
+            printf("%d\n",arr[t-1]+j);
+        }
+
+
+        }
+    }
+return 0;
+}
