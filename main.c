@@ -1,23 +1,26 @@
 #include <stdio.h>
-void pf(int num) {
-    for (int i = 0; i < num; i++) {
-        printf("*");
-        if (i==num-1) {
-            printf("\n");
-        }
-    }
-}
+#include <math.h>
 
 int main() {
-    printf(" ‰»Î÷±Ω«±ﬂ≥§");
-    int lo=0;
-    scanf("%d",&lo);
-    for (int t = 0; t <= lo; t++) {
-        pf(lo-t);
+    int fanwei;
+    printf("Please enter the fanwei:");
+    scanf("%d",&fanwei);
+    int zt;
+    for(int i=1;i<=fanwei;i++) {
+        int sum=0;
+        int nub=i;
+        while (nub!=0) {
+
+            zt=nub%10;
+            nub=nub/10;
+            sum=sum+zt;
+            if (sum==15&&nub==0) {
+                printf("%d\n",i);
+            }
+
+
+        }
     }
-
-
-
     return 0;
 }
 
