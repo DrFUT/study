@@ -14,7 +14,7 @@ int main() {
             p=j%10;
             y=j/10;
             j=j/10;
-            sum=sum+pow(p,t);
+            sum=sum+pow(p,i);
             if (t==sum) {
                 printf("%d",t);
             }
